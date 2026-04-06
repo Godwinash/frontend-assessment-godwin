@@ -6,7 +6,7 @@ The app allows users to browse, search, filter, and explore products from a publ
 
  Live Demo
 
-(Add your deployed URL here)
+([https://frontend-assessment-godwin.vercel.app])
 
  Features
 Server-side rendered product listing (SSR)
